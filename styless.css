@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN SECTION */
+.hero {
+  height: 100vh;
+  background: url("bg.jpg") center/cover fixed;
+  position: relative;
+  overflow: hidden;
+}
+
+/* WATER OVERLAY */
+.water {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg,
+      rgba(255, 255, 255, 0.15),
+      rgba(255, 255, 255, 0.05),
+      rgba(255, 255, 255, 0.15));
+  animation: waterMove 6s infinite linear;
+}
+
+/* WATER ANIMATION */
+@keyframes waterMove {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* CONTENT */
+.content {
+  position: relative;
+  color: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 80px;
+}
+
+.content h1 {
+  font-size: 50px;
+}
+
+.content p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+button {
+  width: fit-content;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* SCROLL SECTION */
+.dummy {
+  height: 100vh;
+}
